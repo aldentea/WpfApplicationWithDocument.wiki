@@ -6,7 +6,7 @@
 
 * **SaveDocument**(string fileName) 現在のドキュメントをファイルに書き出す処理を記述します．ファイル名に応じて出力内容を変えられるように，引数をファイル名にしています．
 * **LoadDocument**(string fileName) ファイルからドキュメントを読み込む処理を記述します．SaveDocumentの逆ですね．
-* **InitializeDocument**() ドキュメントの初期化処理を記述します．
+* **Initialize**() ドキュメントの初期化処理を記述します．
 
 ## ダーティフラグ関連
 
